@@ -1,0 +1,101 @@
+[
+  {
+    "engine": "chromium",
+    "version": "159.0.8154.6",
+    "cases": [
+      {
+        "calendar": "solar",
+        "zone": "Asia/Seoul",
+        "timeKnown": true,
+        "chapters": 13,
+        "monthlyCards": 24,
+        "extraNetwork": false,
+        "textMatchesChromium": true
+      },
+      {
+        "calendar": "lunar",
+        "zone": "Asia/Tokyo",
+        "timeKnown": true,
+        "chapters": 13,
+        "monthlyCards": 24,
+        "extraNetwork": false,
+        "textMatchesChromium": true
+      },
+      {
+        "calendar": "solar",
+        "zone": "Asia/Seoul",
+        "timeKnown": false,
+        "chapters": 13,
+        "monthlyCards": 24,
+        "extraNetwork": false,
+        "textMatchesChromium": true
+      }
+    ]
+  },
+  {
+    "engine": "firefox",
+    "version": "159.0",
+    "cases": [
+      {
+        "calendar": "solar",
+        "zone": "Asia/Seoul",
+        "timeKnown": true,
+        "chapters": 13,
+        "monthlyCards": 24,
+        "extraNetwork": false,
+        "textMatchesChromium": true
+      },
+      {
+        "calendar": "lunar",
+        "zone": "Asia/Tokyo",
+        "timeKnown": true,
+        "chapters": 13,
+        "monthlyCards": 24,
+        "extraNetwork": false,
+        "textMatchesChromium": true
+      },
+      {
+        "calendar": "solar",
+        "zone": "Asia/Seoul",
+        "timeKnown": false,
+        "chapters": 13,
+        "monthlyCards": 24,
+        "extraNetwork": false,
+        "textMatchesChromium": true
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "cases": [
+      {
+        "calendar": "solar",
+        "zone": "Asia/Seoul",
+        "timeKnown": true,
+        "chapters": 13,
+        "monthlyCards": 24,
+        "extraNetwork": false,
+        "textMatchesChromium": true
+      },
+      {
+        "calendar": "lunar",
+        "zone": "Asia/Tokyo",
+        "timeKnown": true,
+        "chapters": 13,
+        "monthlyCards": 24,
+        "extraNetwork": false,
+        "textMatchesChromium": true
+      },
+      {
+        "calendar": "solar",
+        "zone": "Asia/Seoul",
+        "timeKnown": false,
+        "chapters": 13,
+        "monthlyCards": 24,
+        "extraNetwork": false,
+        "textMatchesChromium": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,180 @@
+{
+  "source": "KASI 1920-2100 24기 입기 시각 다운로드 2026-09-01 기준 안내, 2026-11-23 수집",
+  "sourceUrl": "https://astro.kasi.re.kr/kor/almanac/solarTerms/download",
+  "sourceSha256": "508761248c7d18eb1ca1bcb1fcace2ba29f3f511d085321ae1e633c74d8e9e34",
+  "scope": "12 절(奇數 1~23), 1920~2100. KASI 표의 KST UTC+9를 UTC로 변환; 24시 00분 익일로 정규화.",
+  "count": 2172,
+  "differenceHistogram": {
+    "0": 1675,
+    "1": 10,
+    "-1": 302,
+    "-2": 184,
+    "-3": 1
+  },
+  "different": 497,
+  "maxAbsMinutes": 3,
+  "examples": [
+    {
+      "y": 1936,
+      "mo": 5,
+      "id": 7,
+      "official": "7, 1936,  5,  6,  1, 56",
+      "packageUtc": "1936-05-05T16:57:00.000Z",
+      "deltaMinutes": 1
+    },
+    {
+      "y": 1948,
+      "mo": 7,
+      "id": 11,
+      "official": "11, 1948,  7,  7, 14, 44",
+      "packageUtc": "1948-07-07T05:43:00.000Z",
+      "deltaMinutes": -1
+    },
+    {
+      "y": 1954,
+      "mo": 12,
+      "id": 21,
+      "official": "21, 1954, 12,  8,  0, 29",
+      "packageUtc": "1954-12-07T15:28:00.000Z",
+      "deltaMinutes": -1
+    },
+    {
+      "y": 1962,
+      "mo": 3,
+      "id": 3,
+      "official": "3, 1962,  3,  6, 10, 30",
+      "packageUtc": "1962-03-06T01:29:00.000Z",
+      "deltaMinutes": -1
+    },
+    {
+      "y": 1972,
+      "mo": 8,
+      "id": 13,
+      "official": "13, 1972,  8,  7, 19, 29",
+      "packageUtc": "1972-08-07T10:28:00.000Z",
+      "deltaMinutes": -1
+    },
+    {
+      "y": 1975,
+      "mo": 4,
+      "id": 5,
+      "official": "5, 1975,  4,  5, 19,  1",
+      "packageUtc": "1975-04-05T10:02:00.000Z",
+      "deltaMinutes": 1
+    },
+    {
+      "y": 1980,
+      "mo": 3,
+      "id": 3,
+      "official": "3, 1980,  3,  5, 19, 17",
+      "packageUtc": "1980-03-05T10:16:00.000Z",
+      "deltaMinutes": -1
+    },
+    {
+      "y": 1981,
+      "mo": 11,
+      "id": 19,
+      "official": "19, 1981, 11,  7, 21,  9",
+      "packageUtc": "1981-11-07T12:08:00.000Z",
+      "deltaMinutes": -1
+    },
+    {
+      "y": 1988,
+      "mo": 10,
+      "id": 17,
+      "official": "17, 1988, 10,  8, 10, 44",
+      "packageUtc": "1988-10-08T01:45:00.000Z",
+      "deltaMinutes": 1
+    },
+    {
+      "y": 1990,
+      "mo": 11,
+      "id": 19,
+      "official": "19, 1990, 11,  8,  1, 23",
+      "packageUtc": "1990-11-07T16:24:00.000Z",
+      "deltaMinutes": 1
+    },
+    {
+      "y": 2001,
+      "mo": 3,
+      "id": 3,
+      "official": "3, 2001,  3,  5, 21, 33",
+      "packageUtc": "2001-03-05T12:32:00.000Z",
+      "deltaMinutes": -1
+    },
+    {
+      "y": 2006,
+      "mo": 4,
+      "id": 5,
+      "official": "5, 2006,  4,  5,  7, 15",
+      "packageUtc": "2006-04-04T22:16:00.000Z",
+      "deltaMinutes": 1
+    },
+    {
+      "y": 2007,
+      "mo": 10,
+      "id": 17,
+      "official": "17, 2007, 10,  9,  1, 12",
+      "packageUtc": "2007-10-08T16:11:00.000Z",
+      "deltaMinutes": -1
+    },
+    {
+      "y": 2009,
+      "mo": 7,
+      "id": 11,
+      "official": "11, 2009,  7,  7,  8, 14",
+      "packageUtc": "2009-07-06T23:13:00.000Z",
+      "deltaMinutes": -1
+    },
+    {
+      "y": 2010,
+      "mo": 4,
+      "id": 5,
+      "official": "5, 2010,  4,  5,  6, 30",
+      "packageUtc": "2010-04-04T21:31:00.000Z",
+      "deltaMinutes": 1
+    },
+    {
+      "y": 2018,
+      "mo": 2,
+      "id": 1,
+      "official": "1, 2018,  2,  4,  6, 28",
+      "packageUtc": "2018-02-03T21:29:00.000Z",
+      "deltaMinutes": 1
+    },
+    {
+      "y": 2019,
+      "mo": 12,
+      "id": 21,
+      "official": "21, 2019, 12,  7, 19, 18",
+      "packageUtc": "2019-12-07T10:19:00.000Z",
+      "deltaMinutes": 1
+    },
+    {
+      "y": 2022,
+      "mo": 11,
+      "id": 19,
+      "official": "19, 2022, 11,  7, 19, 45",
+      "packageUtc": "2022-11-07T10:46:00.000Z",
+      "deltaMinutes": 1
+    },
+    {
+      "y": 2027,
+      "mo": 4,
+      "id": 5,
+      "official": "5, 2027,  4,  5,  9, 17",
+      "packageUtc": "2027-04-05T00:18:00.000Z",
+      "deltaMinutes": 1
+    },
+    {
+      "y": 2037,
+      "mo": 5,
+      "id": 7,
+      "official": "7, 2037,  5,  5, 12, 50",
+      "packageUtc": "2037-05-05T03:49:00.000Z",
+      "deltaMinutes": -1
+    }
+  ],
+  "errors": [],
+  "notice": "표는 분 단위 반올림 시각. KASI 자료는 고정 UTC+9를 사용하며 역사적인 표준시와 DST를 포함하지 않는다. 일치가 사주 대운의 학파·연령·전환일 해석을 검증하는 것은 아니다."
+}

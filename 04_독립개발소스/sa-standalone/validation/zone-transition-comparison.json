@@ -1,0 +1,12 @@
+{
+  "scope": "서울·도쿄 1920~2020 UTC시간 간격으로 감지한 오프셋 전환 전후 30분 간격 벽시계 표본. Python zoneinfo vs Node Intl, 동일 IANA 계통, 독립 역사 자료 아님.",
+  "transitionCount": {
+    "Asia/Seoul": 26,
+    "Asia/Tokyo": 8
+  },
+  "count": 484,
+  "gaps": 33,
+  "folds": 33,
+  "mismatches": 0,
+  "examples": []
+}

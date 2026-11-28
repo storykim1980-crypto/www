@@ -1,0 +1,885 @@
+{
+  "source": "KASI-derived third-party mirror, NOT direct KASI API",
+  "revision": "0ff3195f2a4bdce0e6b3ff66eb5804593a5adc84",
+  "range": "1998-01-01~2050-12-31",
+  "records": 19358,
+  "forwardCount": 748,
+  "reverseCount": 668,
+  "exceptionCount": 80,
+  "forward": [
+    {
+      "date": "1999-01-17",
+      "mirror": [
+        1998,
+        11,
+        30,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        1,
+        false
+      ]
+    },
+    {
+      "date": "1999-01-18",
+      "mirror": [
+        1998,
+        12,
+        1,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        2,
+        false
+      ]
+    },
+    {
+      "date": "1999-01-19",
+      "mirror": [
+        1998,
+        12,
+        2,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        3,
+        false
+      ]
+    },
+    {
+      "date": "1999-01-20",
+      "mirror": [
+        1998,
+        12,
+        3,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        4,
+        false
+      ]
+    },
+    {
+      "date": "1999-01-21",
+      "mirror": [
+        1998,
+        12,
+        4,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        5,
+        false
+      ]
+    },
+    {
+      "date": "1999-01-22",
+      "mirror": [
+        1998,
+        12,
+        5,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        6,
+        false
+      ]
+    },
+    {
+      "date": "1999-01-23",
+      "mirror": [
+        1998,
+        12,
+        6,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        7,
+        false
+      ]
+    },
+    {
+      "date": "1999-01-24",
+      "mirror": [
+        1998,
+        12,
+        7,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        8,
+        false
+      ]
+    },
+    {
+      "date": "1999-01-25",
+      "mirror": [
+        1998,
+        12,
+        8,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        9,
+        false
+      ]
+    },
+    {
+      "date": "1999-01-26",
+      "mirror": [
+        1998,
+        12,
+        9,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        10,
+        false
+      ]
+    },
+    {
+      "date": "1999-01-27",
+      "mirror": [
+        1998,
+        12,
+        10,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        11,
+        false
+      ]
+    },
+    {
+      "date": "1999-01-28",
+      "mirror": [
+        1998,
+        12,
+        11,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        12,
+        false
+      ]
+    },
+    {
+      "date": "1999-01-29",
+      "mirror": [
+        1998,
+        12,
+        12,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        13,
+        false
+      ]
+    },
+    {
+      "date": "1999-01-30",
+      "mirror": [
+        1998,
+        12,
+        13,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        14,
+        false
+      ]
+    },
+    {
+      "date": "1999-01-31",
+      "mirror": [
+        1998,
+        12,
+        14,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        15,
+        false
+      ]
+    },
+    {
+      "date": "1999-02-01",
+      "mirror": [
+        1998,
+        12,
+        15,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        16,
+        false
+      ]
+    },
+    {
+      "date": "1999-02-02",
+      "mirror": [
+        1998,
+        12,
+        16,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        17,
+        false
+      ]
+    },
+    {
+      "date": "1999-02-03",
+      "mirror": [
+        1998,
+        12,
+        17,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        18,
+        false
+      ]
+    },
+    {
+      "date": "1999-02-04",
+      "mirror": [
+        1998,
+        12,
+        18,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        19,
+        false
+      ]
+    },
+    {
+      "date": "1999-02-05",
+      "mirror": [
+        1998,
+        12,
+        19,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        20,
+        false
+      ]
+    },
+    {
+      "date": "1999-02-06",
+      "mirror": [
+        1998,
+        12,
+        20,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        21,
+        false
+      ]
+    },
+    {
+      "date": "1999-02-07",
+      "mirror": [
+        1998,
+        12,
+        21,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        22,
+        false
+      ]
+    },
+    {
+      "date": "1999-02-08",
+      "mirror": [
+        1998,
+        12,
+        22,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        23,
+        false
+      ]
+    },
+    {
+      "date": "1999-02-09",
+      "mirror": [
+        1998,
+        12,
+        23,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        24,
+        false
+      ]
+    },
+    {
+      "date": "1999-02-10",
+      "mirror": [
+        1998,
+        12,
+        24,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        25,
+        false
+      ]
+    },
+    {
+      "date": "1999-02-11",
+      "mirror": [
+        1998,
+        12,
+        25,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        26,
+        false
+      ]
+    },
+    {
+      "date": "1999-02-12",
+      "mirror": [
+        1998,
+        12,
+        26,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        27,
+        false
+      ]
+    },
+    {
+      "date": "1999-02-13",
+      "mirror": [
+        1998,
+        12,
+        27,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        28,
+        false
+      ]
+    },
+    {
+      "date": "1999-02-14",
+      "mirror": [
+        1998,
+        12,
+        28,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        29,
+        false
+      ]
+    },
+    {
+      "date": "1999-02-15",
+      "mirror": [
+        1998,
+        12,
+        29,
+        false
+      ],
+      "library": [
+        1998,
+        12,
+        30,
+        false
+      ]
+    }
+  ],
+  "reverse": [
+    {
+      "date": "1999-01-18",
+      "lunar": [
+        1998,
+        12,
+        1,
+        false
+      ],
+      "got": "1999-01-17"
+    },
+    {
+      "date": "1999-01-19",
+      "lunar": [
+        1998,
+        12,
+        2,
+        false
+      ],
+      "got": "1999-01-18"
+    },
+    {
+      "date": "1999-01-20",
+      "lunar": [
+        1998,
+        12,
+        3,
+        false
+      ],
+      "got": "1999-01-19"
+    },
+    {
+      "date": "1999-01-21",
+      "lunar": [
+        1998,
+        12,
+        4,
+        false
+      ],
+      "got": "1999-01-20"
+    },
+    {
+      "date": "1999-01-22",
+      "lunar": [
+        1998,
+        12,
+        5,
+        false
+      ],
+      "got": "1999-01-21"
+    },
+    {
+      "date": "1999-01-23",
+      "lunar": [
+        1998,
+        12,
+        6,
+        false
+      ],
+      "got": "1999-01-22"
+    },
+    {
+      "date": "1999-01-24",
+      "lunar": [
+        1998,
+        12,
+        7,
+        false
+      ],
+      "got": "1999-01-23"
+    },
+    {
+      "date": "1999-01-25",
+      "lunar": [
+        1998,
+        12,
+        8,
+        false
+      ],
+      "got": "1999-01-24"
+    },
+    {
+      "date": "1999-01-26",
+      "lunar": [
+        1998,
+        12,
+        9,
+        false
+      ],
+      "got": "1999-01-25"
+    },
+    {
+      "date": "1999-01-27",
+      "lunar": [
+        1998,
+        12,
+        10,
+        false
+      ],
+      "got": "1999-01-26"
+    },
+    {
+      "date": "1999-01-28",
+      "lunar": [
+        1998,
+        12,
+        11,
+        false
+      ],
+      "got": "1999-01-27"
+    },
+    {
+      "date": "1999-01-29",
+      "lunar": [
+        1998,
+        12,
+        12,
+        false
+      ],
+      "got": "1999-01-28"
+    },
+    {
+      "date": "1999-01-30",
+      "lunar": [
+        1998,
+        12,
+        13,
+        false
+      ],
+      "got": "1999-01-29"
+    },
+    {
+      "date": "1999-01-31",
+      "lunar": [
+        1998,
+        12,
+        14,
+        false
+      ],
+      "got": "1999-01-30"
+    },
+    {
+      "date": "1999-02-01",
+      "lunar": [
+        1998,
+        12,
+        15,
+        false
+      ],
+      "got": "1999-01-31"
+    },
+    {
+      "date": "1999-02-02",
+      "lunar": [
+        1998,
+        12,
+        16,
+        false
+      ],
+      "got": "1999-02-01"
+    },
+    {
+      "date": "1999-02-03",
+      "lunar": [
+        1998,
+        12,
+        17,
+        false
+      ],
+      "got": "1999-02-02"
+    },
+    {
+      "date": "1999-02-04",
+      "lunar": [
+        1998,
+        12,
+        18,
+        false
+      ],
+      "got": "1999-02-03"
+    },
+    {
+      "date": "1999-02-05",
+      "lunar": [
+        1998,
+        12,
+        19,
+        false
+      ],
+      "got": "1999-02-04"
+    },
+    {
+      "date": "1999-02-06",
+      "lunar": [
+        1998,
+        12,
+        20,
+        false
+      ],
+      "got": "1999-02-05"
+    },
+    {
+      "date": "1999-02-07",
+      "lunar": [
+        1998,
+        12,
+        21,
+        false
+      ],
+      "got": "1999-02-06"
+    },
+    {
+      "date": "1999-02-08",
+      "lunar": [
+        1998,
+        12,
+        22,
+        false
+      ],
+      "got": "1999-02-07"
+    },
+    {
+      "date": "1999-02-09",
+      "lunar": [
+        1998,
+        12,
+        23,
+        false
+      ],
+      "got": "1999-02-08"
+    },
+    {
+      "date": "1999-02-10",
+      "lunar": [
+        1998,
+        12,
+        24,
+        false
+      ],
+      "got": "1999-02-09"
+    },
+    {
+      "date": "1999-02-11",
+      "lunar": [
+        1998,
+        12,
+        25,
+        false
+      ],
+      "got": "1999-02-10"
+    },
+    {
+      "date": "1999-02-12",
+      "lunar": [
+        1998,
+        12,
+        26,
+        false
+      ],
+      "got": "1999-02-11"
+    },
+    {
+      "date": "1999-02-13",
+      "lunar": [
+        1998,
+        12,
+        27,
+        false
+      ],
+      "got": "1999-02-12"
+    },
+    {
+      "date": "1999-02-14",
+      "lunar": [
+        1998,
+        12,
+        28,
+        false
+      ],
+      "got": "1999-02-13"
+    },
+    {
+      "date": "1999-02-15",
+      "lunar": [
+        1998,
+        12,
+        29,
+        false
+      ],
+      "got": "1999-02-14"
+    },
+    {
+      "date": "2001-04-24",
+      "lunar": [
+        2001,
+        4,
+        1,
+        false
+      ],
+      "got": "2001-04-23"
+    }
+  ],
+  "exceptions": [
+    {
+      "date": "1999-01-17",
+      "error": "Error: only 29 days in lunar year 1998 month 11"
+    },
+    {
+      "date": "2001-04-23",
+      "error": "Error: only 29 days in lunar year 2001 month 3"
+    },
+    {
+      "date": "2005-12-01",
+      "error": "Error: only 29 days in lunar year 2005 month 10"
+    },
+    {
+      "date": "2012-04-21",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-04-22",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-04-23",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-04-24",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-04-25",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-04-26",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-04-27",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-04-28",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-04-29",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-04-30",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-05-01",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-05-02",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-05-03",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-05-04",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-05-05",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-05-06",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-05-07",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-05-08",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-05-09",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-05-10",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-05-11",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-05-12",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-05-13",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-05-14",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-05-15",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-05-16",
+      "error": "Error: wrong lunar year 2012 month -3"
+    },
+    {
+      "date": "2012-05-17",
+      "error": "Error: wrong lunar year 2012 month -3"
+    }
+  ]
+}

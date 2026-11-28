@@ -1,0 +1,7 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {resolveCivilCandidates,researchInterval} from '../lib/decades-research.ts';
+const wall=(year:number,month:number,day:number,hour:number,minute=0)=>({year,month,day,hour,minute});
+test('서울 1955년 UTC+9:30 및 도쿄 UTC+9',()=>{assert.deepEqual(resolveCivilCandidates(wall(1955,7,1,12),'Asia/Seoul').map(x=>new Date(x).toISOString()),['1955-07-01T02:30:00.000Z']);assert.deepEqual(resolveCivilCandidates(wall(1955,7,1,12),'Asia/Tokyo').map(x=>new Date(x).toISOString()),['1955-07-01T03:00:00.000Z']);});
+test('1988 서울 DST 없는 시각과 겹치는 시각 자동 선택 금지',()=>{assert.equal(resolveCivilCandidates(wall(1988,5,8,2,30),'Asia/Seoul').length,0);assert.deepEqual(resolveCivilCandidates(wall(1988,10,9,2,30),'Asia/Seoul').map(x=>new Date(x).toISOString()),['1988-10-08T16:30:00.000Z','1988-10-08T17:30:00.000Z']);});
+test('불명·오류 입력 차단',()=>{assert.throws(()=>resolveCivilCandidates(wall(1955,2,30,12),'Asia/Seoul'));assert.throws(()=>resolveCivilCandidates(wall(1919,1,1,12),'Asia/Seoul'));});
+test('정수 시간 환산 및 역행',()=>{assert.deepEqual(researchInterval(0,3*86400000,true),{status:'ok',days:360,years:1,months:0,day:0});assert.deepEqual(researchInterval(3*86400000,0,false),{status:'ok',days:360,years:1,months:0,day:0});});
+test('분 반올림 오차와 환산 경계가 겹치면 보류',()=>{assert.equal(researchInterval(0,6*60000,true).status,'uncertain');assert.equal(researchInterval(0,6*60000+30000,true).status,'uncertain');assert.equal(researchInterval(0,7*60000,true).status,'ok');assert.equal(researchInterval(0,0,true).status,'uncertain');});

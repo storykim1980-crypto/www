@@ -1,0 +1,173 @@
+{
+  "source": "manseryeok@2.0.0 third-party Korean calendar library, not direct KASI",
+  "scope": "1930~2020 every 10 years, each month 15th 12:00, both sexes, no correction",
+  "count": 240,
+  "sequenceMismatches": 0,
+  "errors": 0,
+  "startDurationUnmatched": 240,
+  "examples": [],
+  "startDurationExamples": [
+    {
+      "y": 1930,
+      "m": 1,
+      "gender": "male",
+      "library": [
+        3,
+        0,
+        14
+      ],
+      "other": [
+        3,
+        0,
+        10
+      ],
+      "normalizedDifferenceDays": 4
+    },
+    {
+      "y": 1930,
+      "m": 1,
+      "gender": "female",
+      "library": [
+        6,
+        9,
+        14
+      ],
+      "other": [
+        6,
+        9,
+        19
+      ],
+      "normalizedDifferenceDays": -5
+    },
+    {
+      "y": 1930,
+      "m": 2,
+      "gender": "male",
+      "library": [
+        6,
+        4,
+        16
+      ],
+      "other": [
+        6,
+        4,
+        21
+      ],
+      "normalizedDifferenceDays": -5
+    },
+    {
+      "y": 1930,
+      "m": 2,
+      "gender": "female",
+      "library": [
+        3,
+        6,
+        15
+      ],
+      "other": [
+        3,
+        6,
+        11
+      ],
+      "normalizedDifferenceDays": 4
+    },
+    {
+      "y": 1930,
+      "m": 3,
+      "gender": "male",
+      "library": [
+        7,
+        1,
+        13
+      ],
+      "other": [
+        7,
+        1,
+        18
+      ],
+      "normalizedDifferenceDays": -5
+    },
+    {
+      "y": 1930,
+      "m": 3,
+      "gender": "female",
+      "library": [
+        2,
+        11,
+        13
+      ],
+      "other": [
+        2,
+        11,
+        9
+      ],
+      "normalizedDifferenceDays": 4
+    },
+    {
+      "y": 1930,
+      "m": 4,
+      "gender": "male",
+      "library": [
+        7,
+        0,
+        12
+      ],
+      "other": [
+        7,
+        0,
+        17
+      ],
+      "normalizedDifferenceDays": -5
+    },
+    {
+      "y": 1930,
+      "m": 4,
+      "gender": "female",
+      "library": [
+        3,
+        2,
+        16
+      ],
+      "other": [
+        3,
+        2,
+        12
+      ],
+      "normalizedDifferenceDays": 4
+    },
+    {
+      "y": 1930,
+      "m": 5,
+      "gender": "male",
+      "library": [
+        7,
+        5,
+        4
+      ],
+      "other": [
+        7,
+        5,
+        10
+      ],
+      "normalizedDifferenceDays": -6
+    },
+    {
+      "y": 1930,
+      "m": 5,
+      "gender": "female",
+      "library": [
+        2,
+        11,
+        17
+      ],
+      "other": [
+        2,
+        11,
+        13
+      ],
+      "normalizedDifferenceDays": 4
+    }
+  ],
+  "errorExamples": [],
+  "notice": "대운 시작 기간은 서로 다른 방식으로 산출한 값을 1년=360일, 1개월=30일로 단순 환산해 비교한 것으로 정오 판정 아님. 시작일·시간대·학파는 전문가 검증 필요"
+}

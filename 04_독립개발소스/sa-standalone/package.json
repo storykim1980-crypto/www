@@ -1,0 +1,32 @@
+{
+  "name": "unsemill-report-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npm run build:browser && tsx server.ts",
+    "test": "tsx --test test.ts",
+    "typecheck": "tsc --noEmit",
+    "validate:calendar": "tsx validation/check-korean-lunar.ts && tsx validation/check-pillars.ts && tsx validation/check-decades.ts",
+    "build:browser": "esbuild src/browser.ts --bundle --platform=browser --format=iife --target=es2020 --minify --outfile=public/report.js",
+    "test:browser": "node validation/check-browser.cjs",
+    "test:cross-browser": "node validation/check-cross-browser.cjs",
+    "test:accessibility": "node validation/check-accessibility.cjs",
+    "test:licenses": "node validation/check-licenses.cjs",
+    "test:sale-lab": "node sale-lab/check.cjs"
+  },
+  "dependencies": {
+    "@types/node": "22.19.0",
+    "korean-lunar-calendar": "0.4.0",
+    "lunar-typescript": "1.8.7",
+    "tsx": "4.23.0",
+    "typescript": "5.9.2"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.13.0",
+    "esbuild": "0.28.2",
+    "jsdom": "26.1.0",
+    "manseryeok": "2.0.0",
+    "playwright": "1.65.1"
+  }
+}

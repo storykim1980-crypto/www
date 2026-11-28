@@ -1,0 +1,28 @@
+{
+  "engine": "Chromium headless desktop + phone-size viewport",
+  "info": [
+    {
+      "case": "1",
+      "chapters": 13,
+      "monthCards": 24,
+      "noAdditionalNetwork": true,
+      "pdf": "/home/user/deliverables/운세방앗간_대운기준개선_가상예시_1.pdf"
+    },
+    {
+      "case": "2",
+      "chapters": 13,
+      "monthCards": 24,
+      "noAdditionalNetwork": true,
+      "pdf": "/home/user/deliverables/운세방앗간_대운기준개선_가상예시_2.pdf"
+    },
+    {
+      "case": "3",
+      "chapters": 13,
+      "monthCards": 24,
+      "noAdditionalNetwork": true,
+      "pdf": "/home/user/deliverables/운세방앗간_대운기준개선_가상예시_3.pdf"
+    }
+  ],
+  "mobile": "gap blocked; DST adjusted; 24 cards; 320, 360, 390px without horizontal overflow",
+  "errors": []
+}

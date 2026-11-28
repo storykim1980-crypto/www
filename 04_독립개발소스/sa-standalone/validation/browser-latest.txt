@@ -1,0 +1,5 @@
+
+> unsemill-report-demo@0.1.0 test:browser
+> node validation/check-browser.cjs
+
+브라우저 모의 테스트: 양력·한국 윤달·옵트인 보관·재열람·삭제·이름 이스케이프·추가 요청 없음 PASS

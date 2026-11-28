@@ -1,0 +1,187 @@
+
+> unsemill-report-demo@0.1.0 validate:calendar
+> tsx validation/check-korean-lunar.ts && tsx validation/check-pillars.ts && tsx validation/check-decades.ts
+
+{"records":19358,"forward":0,"reverse":0,"errors":0,"notice":"제3자 공개 자료와 대조: KASI API 직접 검증이나 사주·대운 전체 검증은 아님"}
+{
+  "source": "manseryeok@2.0.0 third-party Korean calendar library, not direct KASI record",
+  "range": "1920~2020: every 5 years, each month days 10,15,25 at 00:00,12:00,23:00 (splitJasi)",
+  "count": 2268,
+  "mismatches": 0,
+  "errors": 0,
+  "examples": [],
+  "errorExamples": []
+}
+{
+  "source": "manseryeok@2.0.0 third-party Korean calendar library, not direct KASI",
+  "scope": "1930~2020 every 10 years, each month 15th 12:00, both sexes, no correction",
+  "count": 240,
+  "sequenceMismatches": 0,
+  "errors": 0,
+  "startDurationUnmatched": 220,
+  "examples": [],
+  "startDurationExamples": [
+    {
+      "y": 1930,
+      "m": 1,
+      "gender": "female",
+      "library": [
+        6,
+        9,
+        10
+      ],
+      "other": [
+        6,
+        9,
+        19
+      ],
+      "normalizedDifferenceDays": -9
+    },
+    {
+      "y": 1930,
+      "m": 2,
+      "gender": "male",
+      "library": [
+        6,
+        4,
+        20
+      ],
+      "other": [
+        6,
+        4,
+        21
+      ],
+      "normalizedDifferenceDays": -1
+    },
+    {
+      "y": 1930,
+      "m": 2,
+      "gender": "female",
+      "library": [
+        3,
+        6,
+        20
+      ],
+      "other": [
+        3,
+        6,
+        11
+      ],
+      "normalizedDifferenceDays": 9
+    },
+    {
+      "y": 1930,
+      "m": 3,
+      "gender": "male",
+      "library": [
+        7,
+        1,
+        10
+      ],
+      "other": [
+        7,
+        1,
+        18
+      ],
+      "normalizedDifferenceDays": -8
+    },
+    {
+      "y": 1930,
+      "m": 3,
+      "gender": "female",
+      "library": [
+        2,
+        11,
+        10
+      ],
+      "other": [
+        2,
+        11,
+        9
+      ],
+      "normalizedDifferenceDays": 1
+    },
+    {
+      "y": 1930,
+      "m": 4,
+      "gender": "male",
+      "library": [
+        7,
+        0,
+        10
+      ],
+      "other": [
+        7,
+        0,
+        17
+      ],
+      "normalizedDifferenceDays": -7
+    },
+    {
+      "y": 1930,
+      "m": 4,
+      "gender": "female",
+      "library": [
+        3,
+        2,
+        20
+      ],
+      "other": [
+        3,
+        2,
+        12
+      ],
+      "normalizedDifferenceDays": 8
+    },
+    {
+      "y": 1930,
+      "m": 5,
+      "gender": "male",
+      "library": [
+        7,
+        5,
+        0
+      ],
+      "other": [
+        7,
+        5,
+        10
+      ],
+      "normalizedDifferenceDays": -10
+    },
+    {
+      "y": 1930,
+      "m": 5,
+      "gender": "female",
+      "library": [
+        2,
+        11,
+        20
+      ],
+      "other": [
+        2,
+        11,
+        13
+      ],
+      "normalizedDifferenceDays": 7
+    },
+    {
+      "y": 1930,
+      "m": 6,
+      "gender": "male",
+      "library": [
+        7,
+        7,
+        0
+      ],
+      "other": [
+        7,
+        7,
+        2
+      ],
+      "normalizedDifferenceDays": -2
+    }
+  ],
+  "errorExamples": [],
+  "notice": "대운 시작 기간은 서로 다른 방식으로 산출한 값을 1년=360일, 1개월=30일로 단순 환산해 비교한 것으로 정오 판정 아님. 시작일·시간대·학파는 전문가 검증 필요"
+}

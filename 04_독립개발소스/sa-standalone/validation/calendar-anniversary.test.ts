@@ -1,0 +1,5 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {exampleCalendarAdd,exampleCycleDates} from '../lib/calendar-anniversary-research.ts';
+test('평년 2월 말일·윤년의 2월29일을 보수적 예시 정책으로 처리',()=>{assert.deepEqual(exampleCalendarAdd({year:2000,month:2,day:29},1,0,0),{year:2001,month:2,day:28});assert.deepEqual(exampleCalendarAdd({year:2023,month:1,day:31},0,1,0),{year:2023,month:2,day:28});assert.deepEqual(exampleCalendarAdd({year:2023,month:1,day:31},1,1,1),{year:2024,month:3,day:1});});
+test('기간 단위 덧셈은 가상의 양력 날짜에 적용, 고정 360일 더하기와 다름',()=>{assert.deepEqual(exampleCalendarAdd({year:1992,month:8,day:15},7,6,12),{year:2000,month:2,day:27});});
+test('10년 주기는 맨 처음 날짜를 기준으로 직접 계산',()=>{const list=exampleCycleDates({year:2000,month:2,day:29},3);assert.deepEqual(list,[{year:2000,month:2,day:29},{year:2010,month:2,day:28},{year:2020,month:2,day:29}]);});
+test('존재하지 않는 날짜와 환산 범위를 차단',()=>{assert.throws(()=>exampleCalendarAdd({year:2023,month:2,day:29},1,0,0));assert.throws(()=>exampleCalendarAdd({year:2000,month:1,day:1},0,12,0));});

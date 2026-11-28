@@ -1,0 +1,89 @@
+{
+  "source": "KASI 1920–2100 공식 자료와 lunar-typescript 1.8.7, 중국 표준시를 UTC로 환산. KASI는 반올림한 분 단위 기준.",
+  "count": 2172,
+  "errors": 0,
+  "maxAbsSeconds": 151,
+  "maxCases": [
+    {
+      "year": 2099,
+      "month": 2,
+      "deltaSeconds": -151
+    },
+    {
+      "year": 2098,
+      "month": 8,
+      "deltaSeconds": -148
+    },
+    {
+      "year": 2100,
+      "month": 3,
+      "deltaSeconds": -147
+    },
+    {
+      "year": 2095,
+      "month": 12,
+      "deltaSeconds": -144
+    },
+    {
+      "year": 2096,
+      "month": 7,
+      "deltaSeconds": -144
+    },
+    {
+      "year": 2099,
+      "month": 3,
+      "deltaSeconds": -143
+    },
+    {
+      "year": 2095,
+      "month": 8,
+      "deltaSeconds": -142
+    },
+    {
+      "year": 2099,
+      "month": 11,
+      "deltaSeconds": -142
+    },
+    {
+      "year": 2095,
+      "month": 11,
+      "deltaSeconds": -141
+    },
+    {
+      "year": 2096,
+      "month": 5,
+      "deltaSeconds": -140
+    },
+    {
+      "year": 2098,
+      "month": 11,
+      "deltaSeconds": -140
+    },
+    {
+      "year": 2098,
+      "month": 9,
+      "deltaSeconds": -139
+    },
+    {
+      "year": 2099,
+      "month": 7,
+      "deltaSeconds": -139
+    },
+    {
+      "year": 2093,
+      "month": 8,
+      "deltaSeconds": -138
+    },
+    {
+      "year": 2093,
+      "month": 9,
+      "deltaSeconds": -138
+    }
+  ],
+  "absoluteDifferenceBucketsMinutes": {
+    "0": 1831,
+    "1": 276,
+    "2": 65
+  },
+  "notice": "이 최대 차이는 해당 표와의 관측 결과일 뿐, 미래 천문 예측 오차나 출생시각 오차의 보증 범위가 아니다."
+}

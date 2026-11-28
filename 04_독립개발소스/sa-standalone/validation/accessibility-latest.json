@@ -1,0 +1,530 @@
+[
+  {
+    "stage": "form",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "stage": "report-1",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "target": [
+              ".cover-label"
+            ],
+            "html": "<div class=\"cover-label\">운세방앗간</div>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              ".cover-kicker"
+            ],
+            "html": "<div class=\"cover-kicker\">사주로 만나는 나의 이야기</div>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              ".cover > h1"
+            ],
+            "html": "<h1>나의 사주,<br><em>시간을 읽다</em></h1>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              "em"
+            ],
+            "html": "<em>시간을 읽다</em>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              ".cover-intro"
+            ],
+            "html": "<div class=\"cover-intro\">타고난 나의 결에서<br>다가올 시간의 흐름까지</div>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              ".cover-panel"
+            ],
+            "html": "<div class=\"cover-panel\"><span class=\"cover-panel-title\">사주 정보 · 개발 미리보기</span><br>가상인물님 · 양력 1992년 8월 15일 11:00<br>남성 · 대한민국 · 서울 시간대 · 현지 표준시 기준 · 판매용 아님</div>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+          },
+          {
+            "target": [
+              ".cover-panel-title"
+            ],
+            "html": "<span class=\"cover-panel-title\">사주 정보 · 개발 미리보기</span>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+          },
+          {
+            "target": [
+              ".vg-arrow:nth-child(2)"
+            ],
+            "html": "<td class=\"vg-arrow\">→<small>비교</small></td>",
+            "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+          },
+          {
+            "target": [
+              ".vg-arrow:nth-child(4)"
+            ],
+            "html": "<td class=\"vg-arrow\">→<small>분류</small></td>",
+            "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+          },
+          {
+            "target": [
+              "text[x=\"110.0\"]"
+            ],
+            "html": "<text x=\"110.0\" y=\"21.0\" text-anchor=\"middle\" fill=\"#68866b\" font-size=\"12\" font-weight=\"bold\">목</text>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "text[x=\"196.5\"]"
+            ],
+            "html": "<text x=\"196.5\" y=\"83.9\" text-anchor=\"middle\" fill=\"#b95d4a\" font-size=\"12\" font-weight=\"bold\">화</text>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "text[x=\"163.5\"]"
+            ],
+            "html": "<text x=\"163.5\" y=\"185.6\" text-anchor=\"middle\" fill=\"#ad8c4d\" font-size=\"12\" font-weight=\"bold\">토</text>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "text[x=\"56.5\"]"
+            ],
+            "html": "<text x=\"56.5\" y=\"185.6\" text-anchor=\"middle\" fill=\"#777f86\" font-size=\"12\" font-weight=\"bold\">금</text>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "text[x=\"23.5\"]"
+            ],
+            "html": "<text x=\"23.5\" y=\"83.9\" text-anchor=\"middle\" fill=\"#496b7c\" font-size=\"12\" font-weight=\"bold\">수</text>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".visual-row:nth-child(1) > .visual-name > b"
+            ],
+            "html": "<b style=\"color:#68866b\">목</b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".visual-row:nth-child(2) > .visual-name > b"
+            ],
+            "html": "<b style=\"color:#b95d4a\">화</b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".visual-row:nth-child(3) > .visual-name > b"
+            ],
+            "html": "<b style=\"color:#ad8c4d\">토</b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".visual-row:nth-child(4) > .visual-name > b"
+            ],
+            "html": "<b style=\"color:#777f86\">금</b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "td:nth-child(2) > b"
+            ],
+            "html": "<b style=\"color:#777f86\">申<span class=\"han-help\">(신·쇠)</span></b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".element-ledger > tbody > tr > td:nth-child(3) > b"
+            ],
+            "html": "<b style=\"color:#ad8c4d\">戊<span class=\"han-help\">(무·흙)</span></b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "td:nth-child(4) > b"
+            ],
+            "html": "<b style=\"color:#777f86\">申<span class=\"han-help\">(신·쇠)</span></b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "td:nth-child(7) > b"
+            ],
+            "html": "<b style=\"color:#ad8c4d\">戊<span class=\"han-help\">(무·흙)</span></b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "td:nth-child(8) > b"
+            ],
+            "html": "<b style=\"color:#b95d4a\">午<span class=\"han-help\">(오·불)</span></b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "report-2",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "target": [
+              ".cover-label"
+            ],
+            "html": "<div class=\"cover-label\">운세방앗간</div>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              ".cover-kicker"
+            ],
+            "html": "<div class=\"cover-kicker\">사주로 만나는 나의 이야기</div>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              ".cover > h1"
+            ],
+            "html": "<h1>나의 사주,<br><em>시간을 읽다</em></h1>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              "em"
+            ],
+            "html": "<em>시간을 읽다</em>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              ".cover-intro"
+            ],
+            "html": "<div class=\"cover-intro\">타고난 나의 결에서<br>다가올 시간의 흐름까지</div>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              ".cover-panel"
+            ],
+            "html": "<div class=\"cover-panel\"><span class=\"cover-panel-title\">사주 정보 · 개발 미리보기</span><br>가상인물님 · 음력 윤달 2012년 3월 3일 23:30<br>여성 · 일본 · 도쿄 시간대 · 현지 표준시 기준 · 판매용 아님</div>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+          },
+          {
+            "target": [
+              ".cover-panel-title"
+            ],
+            "html": "<span class=\"cover-panel-title\">사주 정보 · 개발 미리보기</span>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+          },
+          {
+            "target": [
+              ".vg-arrow:nth-child(2)"
+            ],
+            "html": "<td class=\"vg-arrow\">→<small>비교</small></td>",
+            "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+          },
+          {
+            "target": [
+              ".vg-arrow:nth-child(4)"
+            ],
+            "html": "<td class=\"vg-arrow\">→<small>분류</small></td>",
+            "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+          },
+          {
+            "target": [
+              "text[x=\"110.0\"]"
+            ],
+            "html": "<text x=\"110.0\" y=\"21.0\" text-anchor=\"middle\" fill=\"#68866b\" font-size=\"12\" font-weight=\"bold\">목</text>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "text[x=\"196.5\"]"
+            ],
+            "html": "<text x=\"196.5\" y=\"83.9\" text-anchor=\"middle\" fill=\"#b95d4a\" font-size=\"12\" font-weight=\"bold\">화</text>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "text[x=\"163.5\"]"
+            ],
+            "html": "<text x=\"163.5\" y=\"185.6\" text-anchor=\"middle\" fill=\"#ad8c4d\" font-size=\"12\" font-weight=\"bold\">토</text>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "text[x=\"56.5\"]"
+            ],
+            "html": "<text x=\"56.5\" y=\"185.6\" text-anchor=\"middle\" fill=\"#777f86\" font-size=\"12\" font-weight=\"bold\">금</text>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "text[x=\"23.5\"]"
+            ],
+            "html": "<text x=\"23.5\" y=\"83.9\" text-anchor=\"middle\" fill=\"#496b7c\" font-size=\"12\" font-weight=\"bold\">수</text>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".visual-row:nth-child(1) > .visual-name > b"
+            ],
+            "html": "<b style=\"color:#68866b\">목</b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".visual-row:nth-child(2) > .visual-name > b"
+            ],
+            "html": "<b style=\"color:#b95d4a\">화</b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".visual-row:nth-child(3) > .visual-name > b"
+            ],
+            "html": "<b style=\"color:#ad8c4d\">토</b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".visual-row:nth-child(4) > .visual-name > b"
+            ],
+            "html": "<b style=\"color:#777f86\">금</b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "td:nth-child(2) > b"
+            ],
+            "html": "<b style=\"color:#ad8c4d\">辰<span class=\"han-help\">(진·흙)</span></b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".element-ledger > tbody > tr > td:nth-child(3) > b"
+            ],
+            "html": "<b style=\"color:#68866b\">甲<span class=\"han-help\">(갑·나무)</span></b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "td:nth-child(4) > b"
+            ],
+            "html": "<b style=\"color:#ad8c4d\">辰<span class=\"han-help\">(진·흙)</span></b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".element-ledger > tbody > tr > td:nth-child(5) > b"
+            ],
+            "html": "<b style=\"color:#68866b\">甲<span class=\"han-help\">(갑·나무)</span></b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "td:nth-child(6) > b"
+            ],
+            "html": "<b style=\"color:#68866b\">寅<span class=\"han-help\">(인·나무)</span></b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "td:nth-child(7) > b"
+            ],
+            "html": "<b style=\"color:#b95d4a\">丙<span class=\"han-help\">(병·불)</span></b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "report-3",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "target": [
+              ".cover-label"
+            ],
+            "html": "<div class=\"cover-label\">운세방앗간</div>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              ".cover-kicker"
+            ],
+            "html": "<div class=\"cover-kicker\">사주로 만나는 나의 이야기</div>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              ".cover > h1"
+            ],
+            "html": "<h1>나의 사주,<br><em>시간을 읽다</em></h1>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              "em"
+            ],
+            "html": "<em>시간을 읽다</em>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              ".cover-intro"
+            ],
+            "html": "<div class=\"cover-intro\">타고난 나의 결에서<br>다가올 시간의 흐름까지</div>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              ".cover-panel"
+            ],
+            "html": "<div class=\"cover-panel\"><span class=\"cover-panel-title\">사주 정보 · 개발 미리보기</span><br>가상인물님 · 양력 1995년 3월 15일 시간 모름<br>여성 · 대한민국 · 서울 시간대 · 출생 시간 미상 · 판매용 아님</div>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+          },
+          {
+            "target": [
+              ".cover-panel-title"
+            ],
+            "html": "<span class=\"cover-panel-title\">사주 정보 · 개발 미리보기</span>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+          },
+          {
+            "target": [
+              ".vg-arrow:nth-child(2)"
+            ],
+            "html": "<td class=\"vg-arrow\">→<small>비교</small></td>",
+            "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+          },
+          {
+            "target": [
+              ".vg-arrow:nth-child(4)"
+            ],
+            "html": "<td class=\"vg-arrow\">→<small>분류</small></td>",
+            "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+          },
+          {
+            "target": [
+              "text[x=\"110.0\"]"
+            ],
+            "html": "<text x=\"110.0\" y=\"21.0\" text-anchor=\"middle\" fill=\"#68866b\" font-size=\"12\" font-weight=\"bold\">목</text>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "text[x=\"196.5\"]"
+            ],
+            "html": "<text x=\"196.5\" y=\"83.9\" text-anchor=\"middle\" fill=\"#b95d4a\" font-size=\"12\" font-weight=\"bold\">화</text>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "text[x=\"163.5\"]"
+            ],
+            "html": "<text x=\"163.5\" y=\"185.6\" text-anchor=\"middle\" fill=\"#ad8c4d\" font-size=\"12\" font-weight=\"bold\">토</text>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "text[x=\"56.5\"]"
+            ],
+            "html": "<text x=\"56.5\" y=\"185.6\" text-anchor=\"middle\" fill=\"#777f86\" font-size=\"12\" font-weight=\"bold\">금</text>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "text[x=\"23.5\"]"
+            ],
+            "html": "<text x=\"23.5\" y=\"83.9\" text-anchor=\"middle\" fill=\"#496b7c\" font-size=\"12\" font-weight=\"bold\">수</text>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".visual-row:nth-child(1) > .visual-name > b"
+            ],
+            "html": "<b style=\"color:#68866b\">목</b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".visual-row:nth-child(2) > .visual-name > b"
+            ],
+            "html": "<b style=\"color:#b95d4a\">화</b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".visual-row:nth-child(3) > .visual-name > b"
+            ],
+            "html": "<b style=\"color:#ad8c4d\">토</b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".visual-row:nth-child(4) > .visual-name > b"
+            ],
+            "html": "<b style=\"color:#777f86\">금</b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".element-ledger > tbody > tr > td:nth-child(1) > b"
+            ],
+            "html": "<b style=\"color:#68866b\">乙<span class=\"han-help\">(을·나무)</span></b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".element-ledger > tbody > tr > td:nth-child(3) > b"
+            ],
+            "html": "<b style=\"color:#ad8c4d\">己<span class=\"han-help\">(기·흙)</span></b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "td:nth-child(4) > b"
+            ],
+            "html": "<b style=\"color:#68866b\">卯<span class=\"han-help\">(묘·나무)</span></b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              ".element-ledger > tbody > tr > td:nth-child(5) > b"
+            ],
+            "html": "<b style=\"color:#68866b\">乙<span class=\"han-help\">(을·나무)</span></b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          },
+          {
+            "target": [
+              "td:nth-child(6) > b"
+            ],
+            "html": "<b style=\"color:#b95d4a\">巳<span class=\"han-help\">(사·불)</span></b>",
+            "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+          }
+        ]
+      }
+    ]
+  }
+]

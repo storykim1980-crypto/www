@@ -1,0 +1,176 @@
+{
+  "source": "manseryeok@2.0.0 third-party Korean calendar library, not direct KASI",
+  "scope": "1930~2020 every 10 years, each month 15th 12:00, both sexes, Korean civil 12:00 = UTC+8 civil 11:00, no other correction",
+  "count": 240,
+  "sequenceMismatches": 0,
+  "errors": 0,
+  "startDurationUnmatched": 112,
+  "differenceHistogram": {
+    "-1": 112
+  },
+  "examples": [],
+  "startDurationExamples": [
+    {
+      "y": 1930,
+      "m": 1,
+      "gender": "male",
+      "library": [
+        3,
+        0,
+        9
+      ],
+      "other": [
+        3,
+        0,
+        10
+      ],
+      "normalizedDifferenceDays": -1
+    },
+    {
+      "y": 1930,
+      "m": 2,
+      "gender": "female",
+      "library": [
+        3,
+        6,
+        10
+      ],
+      "other": [
+        3,
+        6,
+        11
+      ],
+      "normalizedDifferenceDays": -1
+    },
+    {
+      "y": 1930,
+      "m": 3,
+      "gender": "female",
+      "library": [
+        2,
+        11,
+        8
+      ],
+      "other": [
+        2,
+        11,
+        9
+      ],
+      "normalizedDifferenceDays": -1
+    },
+    {
+      "y": 1930,
+      "m": 4,
+      "gender": "female",
+      "library": [
+        3,
+        2,
+        11
+      ],
+      "other": [
+        3,
+        2,
+        12
+      ],
+      "normalizedDifferenceDays": -1
+    },
+    {
+      "y": 1930,
+      "m": 5,
+      "gender": "male",
+      "library": [
+        7,
+        5,
+        9
+      ],
+      "other": [
+        7,
+        5,
+        10
+      ],
+      "normalizedDifferenceDays": -1
+    },
+    {
+      "y": 1930,
+      "m": 5,
+      "gender": "female",
+      "library": [
+        2,
+        11,
+        12
+      ],
+      "other": [
+        2,
+        11,
+        13
+      ],
+      "normalizedDifferenceDays": -1
+    },
+    {
+      "y": 1930,
+      "m": 6,
+      "gender": "male",
+      "library": [
+        7,
+        7,
+        1
+      ],
+      "other": [
+        7,
+        7,
+        2
+      ],
+      "normalizedDifferenceDays": -1
+    },
+    {
+      "y": 1930,
+      "m": 7,
+      "gender": "male",
+      "library": [
+        8,
+        0,
+        19
+      ],
+      "other": [
+        8,
+        0,
+        20
+      ],
+      "normalizedDifferenceDays": -1
+    },
+    {
+      "y": 1930,
+      "m": 9,
+      "gender": "female",
+      "library": [
+        2,
+        2,
+        27
+      ],
+      "other": [
+        2,
+        2,
+        28
+      ],
+      "normalizedDifferenceDays": -1
+    },
+    {
+      "y": 1930,
+      "m": 10,
+      "gender": "male",
+      "library": [
+        8,
+        0,
+        1
+      ],
+      "other": [
+        8,
+        0,
+        2
+      ],
+      "normalizedDifferenceDays": -1
+    }
+  ],
+  "errorExamples": [],
+  "notice": "현대 고정 UTC+9와 UTC+8 기준 실험, 과거 한국 일광절약·표준시와 경도 보정 미적용. 기간은 서로 다른 방식의 1년=360일 1개월=30일 정수일 비교이며 정오 판정 아님."
+}

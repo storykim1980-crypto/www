@@ -1,0 +1,9 @@
+{
+  "scope": "Python zoneinfo vs Node Intl, 서울·도쿄 1920~2020 매월 15일 00시와 12시 4,848건. 같은 IANA 데이터 계통, 월별 표본이며 독립적인 역사 사료가 아니다.",
+  "nodeTz": "2025c",
+  "nodeIcu": "78.2",
+  "count": 4848,
+  "matches": 4848,
+  "mismatches": 0,
+  "examples": []
+}

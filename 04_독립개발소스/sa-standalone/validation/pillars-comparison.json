@@ -1,0 +1,9 @@
+{
+  "source": "manseryeok@2.0.0 third-party Korean calendar library, not direct KASI record",
+  "range": "1920~2020: every 5 years, each month days 10,15,25 at 00:00,12:00,23:00 (splitJasi)",
+  "count": 2268,
+  "mismatches": 0,
+  "errors": 0,
+  "examples": [],
+  "errorExamples": []
+}

@@ -1,0 +1,153 @@
+{
+  "scope": "1930~2020 매 10년 각 월 15일 12시 양 성별 240건. 기준시 UTC+9/UTC+8 고정 차이로 정렬한 실험. 출생지 보정·역사 시간대·서머타임 미반영.",
+  "comparison": "lunar-typescript sect 2의 남은 환산 시간을 12시간 이상이면 1일 올림. 이후 대운 시작 기간을 1년 360일, 1개월 30일로 환산해 manseryeok과 비교.",
+  "count": 240,
+  "mismatchCount": 10,
+  "errorCount": 0,
+  "examples": [
+    {
+      "year": 1930,
+      "month": 1,
+      "gender": "male",
+      "libraryStart": [
+        3,
+        0,
+        9,
+        20
+      ],
+      "referenceStart": [
+        3,
+        0,
+        10
+      ],
+      "roundingDifference": 0
+    },
+    {
+      "year": 1930,
+      "month": 1,
+      "gender": "female",
+      "libraryStart": [
+        6,
+        9,
+        19,
+        6
+      ],
+      "referenceStart": [
+        6,
+        9,
+        19
+      ],
+      "roundingDifference": 0
+    },
+    {
+      "year": 1930,
+      "month": 2,
+      "gender": "male",
+      "libraryStart": [
+        6,
+        4,
+        21,
+        8
+      ],
+      "referenceStart": [
+        6,
+        4,
+        21
+      ],
+      "roundingDifference": 0
+    }
+  ],
+  "mismatchExamples": [
+    {
+      "year": 1940,
+      "month": 9,
+      "gender": "male",
+      "rounded": 2799,
+      "reference": 2798,
+      "unroundedHour": 12,
+      "delta": 1
+    },
+    {
+      "year": 1940,
+      "month": 10,
+      "gender": "female",
+      "rounded": 802,
+      "reference": 801,
+      "unroundedHour": 12,
+      "delta": 1
+    },
+    {
+      "year": 1950,
+      "month": 12,
+      "gender": "male",
+      "rounded": 2643,
+      "reference": 2642,
+      "unroundedHour": 12,
+      "delta": 1
+    },
+    {
+      "year": 1970,
+      "month": 7,
+      "gender": "male",
+      "rounded": 2860,
+      "reference": 2859,
+      "unroundedHour": 12,
+      "delta": 1
+    },
+    {
+      "year": 1980,
+      "month": 10,
+      "gender": "male",
+      "rounded": 2777,
+      "reference": 2776,
+      "unroundedHour": 12,
+      "delta": 1
+    },
+    {
+      "year": 1980,
+      "month": 11,
+      "gender": "female",
+      "rounded": 944,
+      "reference": 943,
+      "unroundedHour": 12,
+      "delta": 1
+    },
+    {
+      "year": 2000,
+      "month": 3,
+      "gender": "female",
+      "rounded": 1182,
+      "reference": 1181,
+      "unroundedHour": 12,
+      "delta": 1
+    },
+    {
+      "year": 2010,
+      "month": 4,
+      "gender": "female",
+      "rounded": 1228,
+      "reference": 1227,
+      "unroundedHour": 12,
+      "delta": 1
+    },
+    {
+      "year": 2010,
+      "month": 11,
+      "gender": "female",
+      "rounded": 912,
+      "reference": 911,
+      "unroundedHour": 12,
+      "delta": 1
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "gender": "male",
+      "rounded": 1108,
+      "reference": 1107,
+      "unroundedHour": 12,
+      "delta": 1
+    }
+  ],
+  "notice": "절입 시각 기준과 역사적 시간대·유파와 독립 공식 데이터를 검증한 것이 아니며 나이·전환 연도 또는 실제 날짜의 정답 여부를 판정하지 않는다."
+}

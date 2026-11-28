@@ -1,0 +1,2 @@
+const assert=require('node:assert/strict');
+(async()=>{const base=`http://127.0.0.1:${process.env.TEST_PORT||3002}`;const r=await fetch(base+'/licenses');assert.equal(r.status,200);assert.match(r.headers.get('content-type'),/^text\/plain/);const s=await r.text();for(const v of ['Jinil Lee','6tail','Yoohyojun','강태종','Permission is hereby granted'])assert.ok(s.includes(v),`missing ${v}`);const form=await (await fetch(base+'/')).text();assert.match(form,/href="\/licenses"/);console.log('제3자 라이선스 링크·고지 PASS')})().catch(e=>{console.error(e);process.exit(1)});

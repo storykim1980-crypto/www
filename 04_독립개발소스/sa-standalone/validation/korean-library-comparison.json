@@ -1,0 +1,13 @@
+{
+  "source": "KASI-derived third-party mirror, not a direct API response",
+  "revision": "0ff3195f2a4bdce0e6b3ff66eb5804593a5adc84",
+  "library": "korean-lunar-calendar@0.4.0",
+  "period": "1998-01-01~2050-12-31",
+  "total": 19358,
+  "mismatch": 0,
+  "reverse": 0,
+  "exception": 0,
+  "examples": [],
+  "reverseExamples": [],
+  "exceptionExamples": []
+}
